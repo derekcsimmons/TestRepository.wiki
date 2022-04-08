@@ -8,7 +8,7 @@ _Just italicizing_
 
 Copied Markup from wiki.press.uchicago.edu:
 
-== Placing a Xerox Service Call ==
+# Placing a Xerox Service Call
 There are two ways to place a Xerox Service Call.  You may:<br>
 *Call 1-800-821-2797
 *Use the online support page at www.xerox.com
